@@ -1,0 +1,187 @@
+/* Reset & Variabel Warna */
+:root {
+    --primary-blue: #3b51a3;
+    --primary-hover: #2d3f82;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #cbd5e1;
+    --bg-light: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+/* Container Utama Split Screen */
+.login-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* SISI KIRI: Area Formulir */
+.login-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: #ffffff;
+    position: relative;
+}
+
+/* Efek dekorasi silang tipis di pojok kiri atas seperti referensi */
+.login-left::before {
+    content: "＋";
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    font-size: 32px;
+    color: #f1f5f9;
+    font-weight: bold;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 360px;
+}
+
+/* Header & Teks */
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.brand-header i {
+    color: var(--primary-blue);
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Form Groups & Inputs */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--text-dark);
+    transition: all 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(59, 81, 163, 0.15);
+}
+
+/* Tombol Submit */
+.btn-login {
+    width: 100%;
+    padding: 11px;
+    background: var(--primary-blue);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    transition: background 0.2s;
+}
+
+.btn-login:hover {
+    background: var(--primary-hover);
+}
+
+/* Teks Footer Bawah */
+.login-footer {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+/* Komponen Alert Gagal */
+.alert {
+    background: #fdf2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* SISI KANAN: Grafis Abstrak (Sesuai Gambar) */
+.login-right {
+    flex: 1;
+    background: linear-gradient(135deg, #0a439b 0%, #2c3e50 100%);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Membuat pola lengkungan melingkar di sisi kanan menggunakan CSS murni */
+.login-right::after {
+    content: "";
+    position: absolute;
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(0,0,0,0) 70%);
+    border-radius: 50%;
+}
+
+/* Responsif untuk Layar Tablet/Mobile Kategori Kecil */
+@media (max-width: 768px) {
+    .login-right {
+        display: none; /* Sembunyikan sisi kanan jika dibuka dari HP */
+    }
+}

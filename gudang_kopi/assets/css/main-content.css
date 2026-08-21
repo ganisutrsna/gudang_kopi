@@ -1,0 +1,245 @@
+.main-content {
+    margin-left: 240px;
+    flex-grow: 1;
+    padding: 25px;
+    width: calc(100% - 240px);
+}
+
+/* Topbar Styling */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--white);
+    padding: 15px 30px;
+    margin: -25px -25px 25px -25px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.topbar .user-info {
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.topbar .btn-logout {
+    background: var(--danger);
+    color: var(--white);
+    padding: 6px 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.topbar .btn-logout:hover {
+    background: #c9302c;
+}
+
+/* UI Layout Containers */
+.table-container {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+}
+
+.table-container h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 2px solid var(--bg-light);
+    padding-bottom: 8px;
+}
+
+/* Form Elements (Seperti di Gambar Referensi) */
+.form-section-title {
+    background: #e6f2ff;
+    color: var(--primary-dark);
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-left: 3px solid var(--primary-color);
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="number"], input[type="date"], select, textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--text-main);
+    background-color: var(--white);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(2, 117, 216, 0.15);
+}
+
+/* Tables Layout */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13px;
+}
+
+table th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    padding: 10px 12px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    color: #334155;
+}
+
+table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Badges & Status */
+.badge {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge.danger { background: #fdf2f2; color: var(--danger); border: 1px solid #fbd5d5; }
+.badge.success { background: #f3faf7; color: var(--success); border: 1px solid #def7ec; }
+
+/* ==========================================================================
+   User Dropdown Menu Styles (Topbar Pojok Kanan)
+   ========================================================================== */
+.user-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle {
+    background: #f8fafc;
+    color: #334155;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.dropdown-toggle:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.dropdown-toggle .arrow {
+    font-size: 9px;
+    color: #64748b;
+}
+
+/* Kotak Menu Melayang */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 105%;
+    background-color: var(--white);
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    z-index: 1000;
+    padding: 5px 0;
+}
+
+/* Link di Dalam Dropdown */
+.dropdown-menu a {
+    color: var(--text-main);
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f1f5f9;
+    color: var(--primary-color);
+}
+
+/* Link Khusus Logout */
+.dropdown-menu a.dropdown-logout {
+    color: var(--danger);
+}
+
+.dropdown-menu a.dropdown-logout:hover {
+    background-color: #fdf2f2;
+    color: var(--danger);
+}
+
+/* Class Toggle via JavaScript */
+.dropdown-menu.show {
+    display: block;
+    animation: fadeIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.main-content {
+    margin-left: 240px;
+    flex-grow: 1;
+    padding: 25px;
+    width: calc(100% - 240px);
+    
+    /* 🛠️ TAMBAHKAN 3 BARIS INI UNTUK MENARIK FOOTER KE BAWAH */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+/* Tambahkan styling footer ini di bagian paling bawah file main-content.css */
+.main-footer {
+    width: 100%;
+    background-color: var(--white);
+    border-top: 1px solid var(--border-color);
+    padding: 15px 30px;
+    margin-top: auto; /* 🌟 Kuncinya di sini: memaksa mendorong dirinya sendiri ke paling bawah */
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-footer strong {
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.footer-credit {
+    font-size: 12px;
+    opacity: 0.8;
+}

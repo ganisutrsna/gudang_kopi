@@ -1,0 +1,18 @@
+<td>
+                                <?php
+                                if ($brg['stok'] > 5) {
+                                    $status = 'Tersedia';
+                                    $badge = 'success';
+                                } elseif ($brg['stok'] < 5) {
+                                    $status = 'Tidak Tersedia';
+                                    $badge = 'danger';
+                                } else { // stok == 5
+                                    $status = 'Warning';
+                                    $badge = 'warning';
+                                }
+                                ?>
+
+                                <span class="badge <?= $badge; ?>">
+                                    <?= $status; ?>
+                                </span>
+                            </td>
